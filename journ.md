@@ -5,6 +5,11 @@ layout: default
 
 # Megan Moodie Creative Non-Fiction Links
 
+##  MIT Press (2025):
+
+"Autoethnography, Undone: Toward a Crip Critique of Ethnographic Realism."
+<https://meganmoodie.github.io/articles/autoethnography.pdf>  
+
 ## Los Angeles Review of Books (2020):
 
 "When The Chronically Ill Go into Remission"  
