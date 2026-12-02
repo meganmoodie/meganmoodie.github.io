@@ -14,25 +14,23 @@ layout: default
     }
 </style>
 
-## “When Lived Experience Becomes Knowledge in Medicine.” The Chemical Sensitivity Podcast, hosted by Aaron Goodman. (2026)
+## “When Lived Experience Becomes Knowledge in Medicine.” The Chemical Sensitivity Podcast, hosted by Aaron Goodman (2026):
 
-[https://www.chemicalsensitivitypodcast.org/1970633/episodes/19037045-mcs-when-lived-experience-becomes-knowledge-in-medicine-megan-moodie-phd](https://www.chemicalsensitivitypodcast.org/1970633/episodes/19037045-mcs-when-lived-experience-becomes-knowledge-in-medicine-megan-moodie-phd)
+<https://www.chemicalsensitivitypodcast.org/1970633/episodes/19037045-mcs-when-lived-experience-becomes-knowledge-in-medicine-megan-moodie-phd>
 
 <audio controls>
   <source src="https://meganmoodie.github.io/audio/chemicalsensitivity.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## "Questions That Matter: Disability in Medicine and Memoir," Jan Grue and Megan Moodie in conversation at The Humanities Center UCSC (2025):
+## "Meeting Street." Brown Cogut Institute for the Humanities, with Emily Lim Rogers (2023):
 
-<iframe class="yt" src="https://www.youtube.com/embed/cDZH7sbmdqI" title="YouTube Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<style>
-    .yt{
-    aspect-ratio: 16 / 9;
-    width: 100%;
-    height: auto;
-    }
-</style>
+<https://humanities.brown.edu/media/meetingst/13>
+
+<audio controls>
+  <source src="https://meganmoodie.github.io/audio/meetingstreet.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 -----
 
