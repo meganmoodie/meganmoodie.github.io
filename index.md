@@ -7,6 +7,12 @@ layout: default
 
 [Image Description: A middle-aged white woman smiles a close-mouthed smile in the foreground. She has wavy brown hair with obvious roots and dark eyes; she is wearing a black turtleneck. Behind her, slightly out of focus, the medium green leaves and grey bark of a California oak tree are visible.]
 
+-----
+
+### You can now read Dr. Moodie’s work on Substack. Check out The Moodie Professor: [![Subscribe on Substack](https://shields.io)](https://meganmoodieb.substack.com/subscribe)
+
+-----
+
 Dr. Megan Moodie is an interdisciplinary scholar, writer, and artist who works in a variety of mediums, from lyrical essay to film and dance to academic research. She has been a professor of anthropology at the University of California, Santa Cruz since 2009, where she teaches classes in feminist theory, disability studies, and medical anthropology that bring together social science research methods and the arts.
 
 Moodie’s first book, We Were Adivasis (University of Chicago Press, 2015), about gender injustice and indigenous communities in India, was described as revealing “new vistas for feminist studies”; her articles have been widely published and reprinted in flagship journals and collections.
