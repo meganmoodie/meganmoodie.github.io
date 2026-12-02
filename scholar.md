@@ -33,12 +33,6 @@ Hsu, V. J., Moodie, M., Dumes, A. A., Rogers, E. L., Carter, C., Broder, E., ...
 *Gastronomica: The Journal of Food and Culture*. 24(3). 19-25.  
 <https://meganmoodie.github.io/articles/gastronomica.pdf>
 
-## 2024. Patients as knowledge partners in the context of complex chronic conditions:
-
-Vox Jo Hsu, Megan Moodie, Abigail Dumes, Emily Lim Rogers, Chelsey Carter, Emma Broder, Daisy Couture, Ilana Löwy, and Emily Mendenhall.  
-*Medical Humanities*.  
-<https://meganmoodie.github.io/articles/patients.pdf>
-
 ## 2022. Community voices: broadening participation in Science, Technology, Engineering, Mathematics, and Medicine among persons with Disabilities:
 
 Megan Moodie, Siobhan Mattison, Logan Gin, Allistair A. Abraham, Feranmi Okanlami, and Katherine Wander.  
