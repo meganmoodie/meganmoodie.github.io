@@ -9,7 +9,7 @@ layout: default
 
 -----
 
-<h2 align="center">You can now read Dr. Moodie’s work on Substack.</h2>
+<h2 align="center">You Can Now Read Dr. Moodie’s Work on Substack.</h2>
 
 <iframe src="https://meganmoodieb.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white; display:block; margin: 20px auto;" frameborder="0" scrolling="no"></iframe>
 
@@ -24,6 +24,8 @@ In literary venues, Moodie’s lyrical essay “Birthright” (Chicago Quarterly
 She is also the subject of an on-going documentary film project about her life in dance, “Inventory of Joy,” created with collaborator Cynthia Ling Lee ([https://vimeo.com/810305619/3b500393c6](https://vimeo.com/810305619/3b500393c6)).
 
 Moodie lives in Santa Cruz with her partner, a linguist, her son, a film buff, and their two salt-and-pepper pugs.
+
+-----
 
 ![pugs](images/pugs.jpg)
 
