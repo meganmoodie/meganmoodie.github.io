@@ -11,6 +11,17 @@ layout: default
 
 # Articles & Commentaries
 
+## 2026. “Medical Noir and the Spiral Form.”
+
+*Literature and Medicine*. 44(1). 4-10.
+<https://meganmoodie.github.io/articles/medicalnoir.pdf>
+
+## 2025. Gratitude, Concluding Thoughts, and a Mini-Manifesto.
+
+Megan Moodie, Sumi Colligan, and Anna Jaysane-Darr
+*In The Disabled Anthropologist*. Routledge. 209-222.
+<https://meganmoodie.github.io/articles/gratitude.pdf>
+
 ## 2025. How to be disabled in a pandemic:
 
 Megan Moodie, Mara Mills, Harris Kornstein, Faye Gibsurg, and Rayna Rapp.  
