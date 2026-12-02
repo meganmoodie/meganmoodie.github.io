@@ -9,11 +9,7 @@ layout: default
 
 -----
 
-<div align="center">
-
-## You can now read Dr. Moodie’s work on Substack.
-
-</div>
+<h2 align="center">You can now read Dr. Moodie’s work on Substack.</h2>
 
 <iframe src="https://meganmoodieb.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white; display:block; margin: 20px auto;" frameborder="0" scrolling="no"></iframe>
 
