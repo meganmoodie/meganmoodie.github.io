@@ -9,7 +9,9 @@ layout: default
 
 -----
 
-### You can now read Dr. Moodie’s work on Substack. Check out The Moodie Professor: <iframe src="https://meganmoodieb.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+### You can now read Dr. Moodie’s work on Substack. Check out The Moodie Professor:
+
+<iframe src="https://meganmoodieb.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
 -----
 
