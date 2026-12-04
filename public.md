@@ -23,6 +23,17 @@ layout: default
   Your browser does not support the audio element.
 </audio>
 
+## "Questions That Matter: Disability in Medicine and Memoir." Jan Grue and Megan Moodie in conversation at The Humanities Center UCSC (2025):
+
+<iframe class="yt" src="https://www.youtube.com/embed/cDZH7sbmdqI" title="YouTube Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<style>
+    .yt{
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
+    }
+</style>
+
 ## "Meeting Street." Brown Cogut Institute for the Humanities, with Emily Lim Rogers (2023):
 
 <https://humanities.brown.edu/media/meetingst/13>
@@ -31,6 +42,16 @@ layout: default
   <source src="https://meganmoodie.github.io/audio/meetingstreet.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
+
+## "An evening with Jen Brea and Megan Moodie." The Humanities Institute (2021):
+<iframe class="yt" src="https://www.youtube.com/embed/bnwRE067do4" title="YouTube Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<style>
+    .yt{
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
+    }
+</style>
 
 -----
 
