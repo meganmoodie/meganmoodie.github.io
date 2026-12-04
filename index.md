@@ -5,7 +5,7 @@ layout: default
 
 ![headshot](images/headshot.jpg)
 
-[Image Description: A middle-aged white woman smiles a close-mouthed smile in the foreground. She has wavy brown hair with obvious roots and dark eyes; she is wearing a black turtleneck. Behind her, slightly out of focus, the medium green leaves and grey bark of a California oak tree are visible.]
+#### [Image Description: A middle-aged white woman smiles a close-mouthed smile in the foreground. She has wavy brown hair with obvious roots and dark eyes; she is wearing a black turtleneck. Behind her, slightly out of focus, the medium green leaves and grey bark of a California oak tree are visible.]
 
 -----
 
@@ -29,7 +29,7 @@ Moodie lives in Santa Cruz with her partner, a linguist, her son, a film buff, a
 
 ![pugs](images/pugs.jpg)
 
-[Image Description: The same middle-aged white woman is smiling with her teeth showing, sitting on a cream-colored couch. Her brown hair has more blonde highlights and she is wearing dark tortoiseshell glasses. Her pants and top are black. The woman leans to the right and on her lap in a stack are a heating pad, a fawn-colored pug and a midnight pug. On her left wrist the woman’s beige FitBit and medical ID bracelet are visible.] 
+#### [Image Description: The same middle-aged white woman is smiling with her teeth showing, sitting on a cream-colored couch. Her brown hair has more blonde highlights and she is wearing dark tortoiseshell glasses. Her pants and top are black. The woman leans to the right and on her lap in a stack are a heating pad, a fawn-colored pug and a midnight pug. On her left wrist the woman’s beige FitBit and medical ID bracelet are visible.] 
 
 -----
 
