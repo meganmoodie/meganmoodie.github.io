@@ -11,7 +11,7 @@ layout: default
 
 # Articles & Commentaries
 
-## 2026. “Medical Noir and the Spiral Form.”
+## 2026. Medical Noir and the Spiral Form.
 
 *Literature and Medicine*. 44(1). 4-10.  
 <https://meganmoodie.com/articles/medicalnoir.pdf>
