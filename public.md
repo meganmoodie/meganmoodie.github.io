@@ -19,7 +19,7 @@ layout: default
 <https://www.chemicalsensitivitypodcast.org/1970633/episodes/19037045-mcs-when-lived-experience-becomes-knowledge-in-medicine-megan-moodie-phd>
 
 <audio controls>
-  <source src="https://meganmoodie.github.io/audio/chemicalsensitivity.mp3" type="audio/mpeg">
+  <source src="audio/chemicalsensitivity.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
@@ -39,7 +39,7 @@ layout: default
 <https://humanities.brown.edu/media/meetingst/13>
 
 <audio controls>
-  <source src="https://meganmoodie.github.io/audio/meetingstreet.mp3" type="audio/mpeg">
+  <source src="audio/meetingstreet.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
