@@ -1,4 +1,6 @@
 remote_theme: "Norok-The-Diablo/cayman-dark"
+url: "https://meganmoodie.com"
+baseurl: ""
 plugins:
   - jekyll-feed
   - jekyll-include-cache
